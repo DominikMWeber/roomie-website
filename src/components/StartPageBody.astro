@@ -31,9 +31,9 @@ const aboutHref = getRelativeLocaleUrl(locale, '/about');
 		/>
 	</div>
 	<p class="slogan">
-		<span>{t('slogan.talk')}</span>
-		<span>{t('slogan.build')}</span>
-		<span>{t('slogan.code')}</span>
+		<span>{t('slogan.talk')}<span class="talk">.</span></span>
+		<span>{t('slogan.build')}<span class="build">.</span></span>
+		<span>{t('slogan.code')}<span class="code">.</span></span>
 	</p>
 	<h1 class="tagline">
 		{t('hero.tagline.prefix')}<span class="tagline-sub">{t('hero.tagline.highlight')}</span>
@@ -81,11 +81,21 @@ const aboutHref = getRelativeLocaleUrl(locale, '/about');
 		justify-content: center;
 		gap: 0 0.5em;
 		margin: 0 0 28px;
-		font-family: var(--font-display);
+		font-family: var(--font-body);
 		font-weight: 700;
 		font-size: 3rem;
 		line-height: 1.1;
 		letter-spacing: -0.02em;
+	}
+	/* only the periods are colored; the words stay ink for legibility */
+	.slogan .talk {
+		color: var(--pink);
+	}
+	.slogan .build {
+		color: var(--teal);
+	}
+	.slogan .code {
+		color: var(--violet);
 	}
 	.tagline {
 		font-size: 2rem;

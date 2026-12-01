@@ -24,7 +24,7 @@ export const ui = {
 		'brand.sub': 'Ein freies pädagogisches Intercom-Projekt',
 
 		'hero.tagline.prefix':
-			'Lasst mich roomie vorstellen: Ein nerdiges und personalisierbares Old-School-Intercom, mit dem sich Groß und Klein Zuhause unterhält — ',
+			'Lasst mich roomie vorstellen: Ein nerdiges und personalisierbares Old-School-Intercom, mit dem sich Groß und Klein Zuhause unterhält ',
 		'hero.tagline.highlight': 'roomie ist ein unabhängiges, nicht-kommerzielles Open-Source-Projekt zum Lernen und Selberbauen.',
 
 		'quote.text':
@@ -34,9 +34,9 @@ export const ui = {
 		'quote.readMore': '→ den ganzen Blogbeitrag lesen',
 
 
-		'slogan.talk': 'Quatschen.',
-		'slogan.build': 'Bauen.',
-		'slogan.code': 'Coden.',
+		'slogan.talk': 'Quatschen',
+		'slogan.build': 'Bauen',
+		'slogan.code': 'Coden',
 
 		'audience.title': 'Für wen ist roomie?',
 		'audience.level': 'Schwierigkeit {n} von 3',
@@ -114,7 +114,7 @@ export const ui = {
 		'brand.sub': 'A free educational intercom project',
 
 		'hero.tagline.prefix':
-			'Let me introduce roomie: a nerdy and customizable old-school intercom that lets young and old talk to each other at home — ',
+			'Let me introduce roomie: a nerdy and customizable old-school intercom that lets young and old talk to each other at home ',
 		'hero.tagline.highlight':
 			"roomie is an independent, non-commercial open-source project for learning and building it yourself.",
 
@@ -125,9 +125,9 @@ export const ui = {
 		'quote.readMore': '→ read the whole blog post',
 
 
-		'slogan.talk': 'Talk.',
-		'slogan.build': 'Build.',
-		'slogan.code': 'Code.',
+		'slogan.talk': 'Talk',
+		'slogan.build': 'Build',
+		'slogan.code': 'Code',
 
 		'audience.title': 'Who is roomie for?',
 		'audience.level': 'Difficulty {n} of 3',
