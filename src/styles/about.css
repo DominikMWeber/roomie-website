@@ -17,6 +17,8 @@
 }
 .profile-hero h2 {
 	margin: 0 0 6px;
+	font-family: var(--font-display);
+	font-weight: 700;
 	font-size: 1.6rem;
 }
 .profile-hero .tagline {
@@ -25,12 +27,26 @@
 	font-size: 0.9rem;
 	color: var(--ink-soft);
 }
-.profile-hero p:not(.tagline) {
-	margin: 0;
-	font-size: 1.05rem;
-	line-height: 1.6;
+/* intro text set like the Start-page quote (Quote.astro): Space Grotesk + pink quotation mark */
+.intro-quote::before {
+	content: '“' / '';
+	display: block;
+	height: 0.45em;
+	margin-bottom: 4px;
+	font-family: var(--font-display);
+	font-size: 5rem;
+	font-weight: 700;
+	line-height: 1;
+	color: var(--pink);
 }
-.profile-hero p + p:not(.tagline) {
+.intro-quote p {
+	margin: 0;
+	font-family: var(--font-display);
+	font-weight: 500;
+	font-size: 1.15rem;
+	line-height: 1.55;
+}
+.intro-quote p + p {
 	margin-top: 1em;
 }
 
@@ -47,7 +63,7 @@
 	border: var(--border);
 	border-radius: var(--radius-md);
 	padding: 24px;
-	font-family: var(--font-display);
+	font-family: var(--font-body);
 	font-weight: 600;
 	font-size: 1.15rem;
 	line-height: 1.35;
@@ -167,7 +183,7 @@
 	display: inline-block;
 	margin-top: 14px;
 	font-weight: 700;
-	font-family: var(--font-display);
+	font-family: var(--font-body);
 	text-decoration: underline;
 	text-underline-offset: 3px;
 }
