@@ -1,6 +1,7 @@
 ---
 import { PARTS, PRICES_AS_OF, TOOLS, bomTotal, formatEuro } from '../lib/build';
 import type { Locale } from '../i18n/ui';
+import { useTranslations } from '../i18n/utils';
 
 interface Props {
 	locale: Locale;
@@ -8,6 +9,7 @@ interface Props {
 	kind: 'parts' | 'tools';
 }
 const { locale, kind } = Astro.props;
+const t = useTranslations(locale);
 
 const labels = {
 	de: {
@@ -52,7 +54,7 @@ const dash = '–';
 							<td>
 								{p.shop ? (
 									<a href={p.shop.href} target="_blank" rel="noopener">
-										{p.shop.label}
+										{p.shop.label} <span class="visually-hidden">{t('a11y.newTab')}</span>
 									</a>
 								) : (
 									dash

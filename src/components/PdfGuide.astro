@@ -22,7 +22,9 @@ const pdfSrc = '/manuals/roomie-kurzanleitung-de-v5.pdf';
 		<div class="pdf-viewer">
 			<iframe src={`${pdfSrc}#view=Fit&toolbar=0`} title={t('guide.title')} />
 		</div>
-		<a class="pdf-open" href={pdfSrc} target="_blank" rel="noopener">{t('guide.openPdf')}</a>
+		<a class="pdf-open" href={pdfSrc} target="_blank" rel="noopener"
+			>{t('guide.openPdf')} <span class="visually-hidden">{t('a11y.newTab')}</span></a
+		>
 	</div>
 </section>
 

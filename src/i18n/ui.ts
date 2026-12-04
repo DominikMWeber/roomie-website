@@ -20,6 +20,7 @@ export const ui = {
 		'nav.github': 'GitHub',
 		'nav.docs': 'Docs',
 		'nav.comingSoon': 'Bald verfügbar',
+		'a11y.newTab': '(öffnet in neuem Tab)',
 
 		'brand.sub': 'Ein freies pädagogisches Intercom-Projekt',
 
@@ -110,6 +111,7 @@ export const ui = {
 		'nav.github': 'GitHub',
 		'nav.docs': 'Docs',
 		'nav.comingSoon': 'Coming soon',
+		'a11y.newTab': '(opens in new tab)',
 
 		'brand.sub': 'A free educational intercom project',
 

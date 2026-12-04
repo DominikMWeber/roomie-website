@@ -52,7 +52,7 @@ const docsHref = getRelativeLocaleUrl(locale, '/docs');
 				</svg>
 			</summary>
 			<div class="dev-menu">
-				<a class="dev-item dev-link" href="https://github.com/roomie-edu">
+				<a class="dev-item dev-link" href="https://github.com/roomie-edu" target="_blank" rel="noopener">
 					{t('nav.github')}
 					<svg class="external-icon" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
 						<path
@@ -63,8 +63,11 @@ const docsHref = getRelativeLocaleUrl(locale, '/docs');
 							stroke-linejoin="round"
 						/>
 					</svg>
+					<span class="visually-hidden">{t('a11y.newTab')}</span>
 				</a>
-				<a class="dev-item dev-link" href={docsHref}>{t('nav.docs')}</a>
+				<a class="dev-item dev-link" href={docsHref} target="_blank" rel="noopener"
+					>{t('nav.docs')} <span class="visually-hidden">{t('a11y.newTab')}</span></a
+				>
 			</div>
 		</details>
 	</div>
