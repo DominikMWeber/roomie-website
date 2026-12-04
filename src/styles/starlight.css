@@ -1,0 +1,23 @@
+/*
+  Starlight theme for the /docs section: maps Starlight's variables onto the site's
+  tokens (fonts, brand pink). Otherwise kept close to Starlight's defaults, incl. its
+  own dark mode, since docs pages are read for long stretches.
+*/
+:root {
+	--sl-font: var(--font-body);
+	--sl-font-mono: var(--font-mono);
+	/* dark mode: brand pink is bright enough on the dark background */
+	--sl-color-accent-low: color-mix(in srgb, var(--pink) 25%, black);
+	--sl-color-accent: var(--pink);
+	--sl-color-accent-high: color-mix(in srgb, var(--pink) 30%, white);
+}
+:root[data-theme='light'] {
+	/* light mode: darkened pink so links keep enough contrast on white */
+	--sl-color-accent-low: var(--pink-soft);
+	--sl-color-accent: color-mix(in srgb, var(--pink) 70%, black);
+	--sl-color-accent-high: color-mix(in srgb, var(--pink) 40%, black);
+}
+.site-title {
+	font-family: var(--font-brand);
+	font-weight: 600;
+}

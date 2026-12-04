@@ -46,6 +46,10 @@ Schema requires `locale: 'de' | 'en'` and `translationId` (a shared string key p
 
 Each post has an `image` field (defaults to `/images/blog/placeholder-1.svg` if omitted in frontmatter) — dummy pastel-illustration SVGs live in `public/images/blog/`. Blog cards (the Start-page teaser grid and the `/blog` listing grid) both render through the shared `src/components/PostCard.astro` — image on top, hover/focus lift (`translate: 0 -8px`), title turns pink + underlines on hover. Reuse `PostCard` for any new post-listing UI rather than re-implementing the card markup.
 
+## Docs section (Starlight)
+
+`/docs` (DE) and `/en/docs` (EN) are a Starlight (`@astrojs/starlight`) section with its own layout, sidebar, dark mode and Pagefind search (search only works in `npm run build` output, not in dev). Starlight takes its locales from the Astro `i18n` config — never add a Starlight `locales` option (it throws when both exist). Content lives in the `docs` collection (`src/content.config.ts`): German pages under `src/content/docs/docs/`, English under `src/content/docs/en/docs/`, with identical file paths per language so Starlight pairs them. The sidebar is defined by slug in `astro.config.mjs`; add new pages there. `disable404Route: true` keeps Starlight from injecting a site-wide 404 page. Theming is in `src/styles/starlight.css`, mapping Starlight's `--sl-*` variables onto the site tokens (Lexend, JetBrains Mono, brand pink; Fredoka for the site title). The page design rules below don't apply to the docs. It's linked from the header's Dev menu. The current pages are sample content (overview, setup, LED placeholder table). Build warnings about a missing `i18n` collection and a missing `site` option for the sitemap are expected and harmless.
+
 ## Components & styling
 
 `BaseLayout.astro` wraps every page (`<html lang={locale}>`, imports `fonts.css`/`tokens.css`/`global.css`, renders `Header` + `<slot />` + `Footer`). `StartPageBody.astro` composes the Start page's locale-driven sections so `src/pages/index.astro` / `en/index.astro` stay thin `locale` prop wrappers instead of two hand-synced copies.
