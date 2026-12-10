@@ -23,7 +23,7 @@ const tiers = [
 		{
 			tiers.map((tier) => (
 				<li>
-					<a class="audience-card sketch" href={tier.href}>
+					<a class="audience-card card-link" href={tier.href}>
 						<span class="level level-dots" role="img" aria-label={t('audience.level').replace('{n}', String(tier.level))}>
 							{[1, 2, 3].map((n) => (
 								<span class:list={['dot', { on: n <= tier.level }]} />
@@ -67,7 +67,7 @@ const tiers = [
 	.audience-card:hover,
 	.audience-card:focus-visible {
 		translate: 0 -8px;
-		box-shadow: 5px 5px 0 var(--ink);
+		box-shadow: var(--shadow-card-hover);
 		color: var(--ink);
 	}
 	.level {

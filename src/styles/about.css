@@ -152,7 +152,7 @@
 	color: var(--pink);
 }
 
-/* closing link back to the project: a clickable .sketch card */
+/* closing link back to the project: a clickable .card-link */
 .closing-card {
 	display: block;
 	margin-top: 72px;
@@ -168,7 +168,7 @@
 .closing-card:hover,
 .closing-card:focus-visible {
 	translate: 0 -8px;
-	box-shadow: 5px 5px 0 var(--ink);
+	box-shadow: var(--shadow-card-hover);
 	color: var(--ink);
 }
 .closing-card h2 {

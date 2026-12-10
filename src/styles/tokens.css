@@ -24,8 +24,10 @@
 	--border-thin: 2px solid var(--ink);
 	--radius-lg: 24px;
 	--radius-md: 18px;
-	/* slightly uneven corners for the sketched double outline (.sketch) */
-	--radius-sketch: 20px 26px 22px 28px;
+
+	/* soft grey shadow marking clickable cards (.card-link), stronger on hover */
+	--shadow-card: 0 8px 20px color-mix(in srgb, var(--ink) 38%, transparent);
+	--shadow-card-hover: 0 18px 34px color-mix(in srgb, var(--ink) 45%, transparent);
 
 	--font-display: 'Space Grotesk', sans-serif;
 	--font-body: 'Lexend', sans-serif;
