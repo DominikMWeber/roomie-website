@@ -8,7 +8,7 @@ translationId: roomie-intro
 
 Lasst mich roomie vorstellen: Ein nerdiges und personalisierbares Old-School-Intercom, mit dem sich Groß und Klein Zuhause von verschiedenen Zimmern aus unterhalten kann — realisiert mit ESP32-Mikrocontrollern.
 
-Als Patenonkel eines vierjährigen Bubs wollte ich ein technisches System schaffen, das Kinder spielerisch an Kommunikationstechnik heranführt. Wichtig war mir hierbei, auf Bildschirmzeit mit funktionsüberladenen, süchtig machenden Smartphones zu verzichten.
+Als Patenonkel eines kleinen Jungen wollte ich ein technisches System schaffen, das Kinder spielerisch an Kommunikationstechnik heranführt. Wichtig war mir hierbei, auf Bildschirmzeit mit funktionsüberladenen, süchtig machenden Smartphones zu verzichten.
 
 Roomie ist als simples und haptisches Gegenstück zu den Smart Devices der modernen Welt gedacht — mit ihren winzigen, unintuitiven Bedienelementen ohne haptisches Feedback und einer erschlagenden Anzahl an Gerätezuständen.
 

@@ -8,7 +8,7 @@ translationId: roomie-intro
 
 Let me introduce roomie: an old-school, nerdy and customizable intercom system that lets roommates talk to each other from different locations at home — running on ESP32 platforms.
 
-As a godfather raising a 4-year-old lad, I wanted to provide a system that introduces kids to communication technology through real conversations, in a setup that's fun to use. A setup that reduces screen time away from feature-overloaded, addictive smartphones.
+As a godfather raising a young lad, I wanted to provide a system that introduces kids to communication technology through real conversations, in a setup that's fun to use. A setup that reduces screen time away from feature-overloaded, addictive smartphones.
 
 Roomie is designed to be a simple and responsive counterpart to the modern world's smart devices, with their tiny, non-intuitive controls without haptic feedback and an overwhelming number of device states.
 
