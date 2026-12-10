@@ -29,7 +29,7 @@ export const ui = {
 		'hero.tagline.highlight': 'roomie ist ein unabhängiges, nicht-kommerzielles Open-Source-Projekt zum Lernen und Selberbauen.',
 
 		'quote.text':
-			'Als Patenonkel eines kleinen Bubs wollte ich ein technisches System schaffen, das Kinder spielerisch an Kommunikationstechnik heranführt. Wichtig war mir hierbei, auf Bildschirmzeit mit funktionsüberladenen, süchtig machenden Smartphones zu verzichten.',
+			'Als Patenonkel eines kleinen Jungen wollte ich ein technisches System schaffen, das Kinder spielerisch an Kommunikationstechnik heranführt. Wichtig war mir hierbei, auf Bildschirmzeit mit funktionsüberladenen, süchtig machenden Smartphones zu verzichten.',
 		'quote.attribution': 'Dominik',
 		'quote.role': 'Erfinder von roomie',
 		'quote.readMore': '→ den ganzen Blogbeitrag lesen',
@@ -44,7 +44,7 @@ export const ui = {
 		'audience.talk.title': 'Quatschen',
 		'audience.talk.who': 'Für alle, sobald roomie eingerichtet ist',
 		'audience.talk.desc':
-			'Grünen Knopf halten zum Anrufen, roten Knopf antippen zum Auflegen – mehr musst Du nicht wissen. Das klappt schon bei den Kleinsten.',
+			'Grünen Knopf halten zum Anrufen, roten Knopf antippen zum Auflegen – mehr musst Du nicht wissen. Das kann jeder!',
 		'audience.talk.cta': 'So bedienst Du roomie',
 		'audience.build.title': 'Bauen & einrichten',
 		'audience.build.who': 'Mit Grundkenntnissen in Elektronik',
@@ -52,7 +52,7 @@ export const ui = {
 			'Du hattest schon mal einen Lötkolben in der Hand? Dann baust Du mit der Schritt-für-Schritt-Anleitung Deine eigenen roomie-Einheiten und richtest sie in Deinem WLAN ein.',
 		'audience.build.cta': 'Zur Bauanleitung',
 		'audience.code.title': 'Coden',
-		'audience.code.who': 'Mit Vorkenntnissen in Programmierung und Elektronik',
+		'audience.code.who': 'Mit Vorkenntnissen in Programmierung und Mikrocontrollern',
 		'audience.code.desc':
 			'Du willst verstehen, wie roomie unter der Haube funktioniert, und es verändern oder weiterentwickeln? Dann bist Du hier richtig.',
 		'audience.code.cta': 'Zu den Kursen',
@@ -136,7 +136,7 @@ export const ui = {
 		'audience.talk.title': 'Talk',
 		'audience.talk.who': 'For everyone, once roomie is set up',
 		'audience.talk.desc':
-			"Hold the green button to call, tap the red one to hang up – that's all you need to know. Even the little ones can do it.",
+			"Hold the green button to call, tap the red one to hang up – that's all you need to know. Everybody can do that!",
 		'audience.talk.cta': 'How to use roomie',
 		'audience.build.title': 'Build & set up',
 		'audience.build.who': 'With basic electronics skills',
@@ -144,7 +144,7 @@ export const ui = {
 			"Held a soldering iron before? Then the step-by-step instructions will help you build your own roomie units and set them up on your WiFi.",
 		'audience.build.cta': 'To the build guide',
 		'audience.code.title': 'Code',
-		'audience.code.who': 'With prior knowledge of programming and electronics',
+		'audience.code.who': 'With prior knowledge of programming and microcontrollers',
 		'audience.code.desc':
 			'Want to understand how roomie works under the hood, and change it or develop it further? Then this is for you.',
 		'audience.code.cta': 'To the courses',
