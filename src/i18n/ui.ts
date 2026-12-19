@@ -81,7 +81,7 @@ export const ui = {
 
 		'guide.title': 'Kurzanleitung',
 		'guide.desc':
-			'Ein kurzer Überblick als Comic: Oben richtest Du roomie ein, unten siehst Du, wie jeder roomie bedienen kann. Lese die Anleitung direkt hier im Browser oder lade sie Dir als PDF herunter.',
+			'Ein kurzer Überblick als Comic: Oben richtest Du roomie ein, unten siehst Du, wie jeder roomie bedienen kann. Lies die Anleitung direkt hier im Browser oder lade sie Dir als PDF herunter.',
 		'guide.openPdf': 'PDF öffnen ↗',
 		'guide.deOnly': '',
 
@@ -161,7 +161,7 @@ export const ui = {
 			'roomie needs no app and no account. The system runs entirely on your local network, playing your favorite personal sounds from the SD card you plug in.',
 		'feature.dev.title': 'Professionally engineered!',
 		'feature.dev.desc':
-			'roomie runs on ESP32-S3 microcontrollers on a custom-designed hardware board. Built with Visual Studi Code, PlatformIO, and the Espressif IDF. roomie units talk to each other over the network via UDP and CoAP.',
+			'roomie runs on ESP32-S3 microcontrollers on a custom-designed hardware board. Built with Visual Studio Code, PlatformIO, and the Espressif IDF. roomie units talk to each other over the network via UDP and CoAP.',
 
 		'build.title': 'Build',
 		'build.sub': 'Build your own roomie, step by step',
