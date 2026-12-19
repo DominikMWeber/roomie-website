@@ -1,7 +1,6 @@
 /* shared by src/pages/ai-usage.astro and src/pages/en/ai-usage.astro */
 .lead {
-	margin: 0 auto;
-	max-width: 62ch;
+	margin: 0;
 	font-size: 1.15rem;
 	line-height: 1.7;
 }
@@ -28,7 +27,6 @@
 }
 .ai-note {
 	margin: 28px 0 0;
-	max-width: 62ch;
 	font-style: italic;
 	font-size: 0.95rem;
 	line-height: 1.7;
