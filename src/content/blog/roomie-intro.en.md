@@ -1,6 +1,6 @@
 ---
 title: "Introducing roomie"
-description: "An old-school, customizable ESP32 intercom that keeps kids talking — running on ESP32 platforms."
+description: "An old-school, nerdy and customizable intercom system that lets roommates talk to each other from different locations at home — running on ESP32 platforms."
 date: 2026-09-01
 locale: en
 translationId: roomie-intro
@@ -22,6 +22,6 @@ The method that probably influenced roomie's design the most is the concept of "
 
 With this website, I want to reach all of you: This website is intended to be a resource for tech enthusiasts who want to build roomie together with their family, kids, roommates, or partner and use it at home. The website’s playful design shouldn’t obscure the fact that roomie is the result of semi-professional development work. For the future, I plan to use this project to offer a free self-study course on this website that provides an introduction to professional firmware development at technical college level.
 
-Many thanks to my friend Isabell Waghals for designing the PCB layout.
+Many thanks to my friends Isabell Waghals and Patrick Gerling for designing the PCB layout.
 
 *Notes on the use of AI: The english version of this post was written entirely without the use of genAI.*

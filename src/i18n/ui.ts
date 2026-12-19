@@ -44,7 +44,7 @@ export const ui = {
 		'audience.talk.title': 'Quatschen',
 		'audience.talk.who': 'Für alle, sobald roomie eingerichtet ist',
 		'audience.talk.desc':
-			'Grünen Knopf halten zum Anrufen, roten Knopf antippen zum Auflegen – mehr musst Du nicht wissen. Das kann jeder!',
+			'Halte den grünen Button zum Anrufen, drücke den roten Button zum Auflegen – mehr musst Du nicht wissen. Das kann jeder!',
 		'audience.talk.cta': 'So bedienst Du roomie',
 		'audience.build.title': 'Bauen & einrichten',
 		'audience.build.who': 'Mit Grundkenntnissen in Elektronik',
@@ -63,13 +63,13 @@ export const ui = {
 			'Das Design von roomie soll an die Spielkonsolen der 90er und 2000er erinnern. Die Bedienelemente sind selbsterklärend: zwei Arcade-Buttons für eingehende und ausgehende Anrufe und ein analoger Lautstärke-Drehregler.',
 		'feature.build.title': 'Zum Nachbauen!',
 		'feature.build.desc':
-			'Jeder kann sich seinen eigenen roomie zusammenbauen. Natürlich brauchst Du mindestens zwei Einheiten zum Telefonieren. Alle notwendigen Software- und Hardware-Dateien findest Du zur freien Verwendung im verlinkten Repository!',
+			'Jeder kann sich seinen eigenen roomie zusammenbauen. Natürlich brauchst Du mindestens zwei Einheiten zum Telefonieren. Alle notwendigen Software- und Hardware-Dateien findest Du zur freien Verwendung im github-Repository!',
 		'feature.personalize.title': 'Personalisiert losquatschen!',
 		'feature.personalize.desc':
 			'Für roomie brauchst Du keine App und keinen Account. Das System läuft komplett in Deinem lokalen Netzwerk und spielt dabei Deine persönlichen Lieblingsklänge, die Du auf der eingesteckten SD-Karte ablegst.',
 		'feature.dev.title': 'Professionell entwickelt!',
 		'feature.dev.desc':
-			'roomie basiert auf ESP32S3-Mikrocontrollern mit einer eigens entwickelten Hardwareplatine. Programmiert mit VS Code, PlatformIO und Espressif IDF/FreeRTOS. Die roomie-Einheiten unterhalten sich im Netzwerk über UDP und CoAP.',
+			'roomie basiert auf ESP32S3-Mikrocontrollern mit einer eigens entwickelten Hardwareplatine. Programmiert mit Visual Studio Code, PlatformIO und Espressif IDF. Die roomie-Einheiten unterhalten sich im Netzwerk über UDP und CoAP.',
 
 		'build.title': 'Bauen',
 		'build.sub': 'Roomie Schritt für Schritt selbst nachbauen',
@@ -81,7 +81,7 @@ export const ui = {
 
 		'guide.title': 'Kurzanleitung',
 		'guide.desc':
-			'Ein kurzer Überblick als Comic: Oben richtest Du roomie ein, unten siehst Du, wie alle roomie bedienen. Hier direkt lesen oder als PDF herunterladen.',
+			'Ein kurzer Überblick als Comic: Oben richtest Du roomie ein, unten siehst Du, wie jeder roomie bedienen kann. Lese die Anleitung direkt hier im Browser oder lade sie Dir als PDF herunter.',
 		'guide.openPdf': 'PDF öffnen ↗',
 		'guide.deOnly': '',
 
@@ -155,13 +155,13 @@ export const ui = {
 			"roomie's design takes inspiration from the game consoles of the 90s and 2000s. The controls are self-explanatory: two arcade buttons for incoming and outgoing calls, and an analog volume dial.",
 		'feature.build.title': 'Build your own!',
 		'feature.build.desc':
-			"Anyone can build their own roomie. You'll need at least two units to talk to each other, of course. All the software and hardware files you need are freely available in the linked repository!",
+			"Anyone can build their own roomie. You'll need at least two units to talk to each other, of course. All the software and hardware files you need are freely available in the github repository!",
 		'feature.personalize.title': 'Personalized chit-chat!',
 		'feature.personalize.desc':
 			'roomie needs no app and no account. The system runs entirely on your local network, playing your favorite personal sounds from the SD card you plug in.',
 		'feature.dev.title': 'Professionally engineered!',
 		'feature.dev.desc':
-			'roomie runs on ESP32-S3 microcontrollers on a custom-designed hardware board. Built with VS Code, PlatformIO, and the Espressif IDF/FreeRTOS. roomie units talk to each other over the network via UDP and CoAP.',
+			'roomie runs on ESP32-S3 microcontrollers on a custom-designed hardware board. Built with Visual Studi Code, PlatformIO, and the Espressif IDF. roomie units talk to each other over the network via UDP and CoAP.',
 
 		'build.title': 'Build',
 		'build.sub': 'Build your own roomie, step by step',
